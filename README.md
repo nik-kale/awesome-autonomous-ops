@@ -95,6 +95,8 @@ Model Context Protocol servers and gateways that expose operational tools, ticke
 
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** – Self-hosted MCP bridge for agent sessions, approvals, audit/replay, and backend-selectable Docker/Kubernetes execution sandboxes.
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** – MIT-licensed split MCP servers (keyless docs at `imbawallet.com/mcp/docs` and Ed25519-signed prepaid spend at `imbawallet.com/mcp/spend`) letting autonomous operations agents issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and digital gift cards within strict prepaid budget isolation and zero crypto-withdrawal endpoints.
+
 - **[SolidPing](https://github.com/fclairamb/solidping)** – Self-hosted uptime monitoring with an MCP server (remote OAuth 2.1 or stdio): agents read checks, results and incidents, and manage checks.
 
 - **[PulseMCP](https://github.com/pulsemcp/mcp-servers)** – Community directory of MCP servers, including ops-focused implementations for observability and infrastructure tools.
