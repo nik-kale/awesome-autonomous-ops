@@ -1,18 +1,17 @@
 {
-  "generated_at": "2026-12-13T15:05:38.000562+00:00",
+  "generated_at": "2026-12-14T16:27:19.892234+00:00",
   "overview": {
     "total_projects": 40,
-    "total_stars": 669253,
-    "total_forks": 125537
+    "total_stars": 666469,
+    "total_forks": 125389
   },
   "freshness_distribution": {
-    "active": 30,
-    "moderate": 4,
-    "stale": 1
+    "active": 28,
+    "moderate": 4
   },
   "top_languages": {
-    "Python": 18,
-    "TypeScript": 7,
+    "Python": 16,
+    "TypeScript": 6,
     "Go": 5,
     "null": 2,
     "Groovy": 1,
@@ -21,8 +20,8 @@
   },
   "license_distribution": {
     "Apache-2.0": 17,
-    "MIT": 12,
-    "NOASSERTION": 4,
+    "MIT": 10,
+    "NOASSERTION": 3,
     "AGPL-3.0": 2
   }
 }
