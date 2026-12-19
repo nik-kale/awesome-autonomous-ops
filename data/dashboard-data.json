@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T07:24:50.309184+00:00",
+  "generated_at": "2026-12-19T07:05:51.008069+00:00",
   "overview": {
     "total_projects": 40,
-    "total_stars": 669678,
-    "total_forks": 126024
+    "total_stars": 669972,
+    "total_forks": 126182
   },
   "freshness_distribution": {
-    "active": 30,
-    "moderate": 4,
+    "active": 29,
+    "moderate": 5,
     "stale": 1
   },
   "top_languages": {
