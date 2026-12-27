@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T07:53:03.784043+00:00",
+  "generated_at": "2026-12-27T07:53:19.191121+00:00",
   "overview": {
     "total_projects": 40,
-    "total_stars": 672178,
-    "total_forks": 127286
+    "total_stars": 672605,
+    "total_forks": 127505
   },
   "freshness_distribution": {
     "active": 29,
-    "moderate": 5,
-    "stale": 1
+    "stale": 4,
+    "moderate": 2
   },
   "top_languages": {
     "Python": 18,
